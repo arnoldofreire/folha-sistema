@@ -1,0 +1,32 @@
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build do PyInstaller
+build/
+dist/
+*.spec
+
+# Relatorios e pastas geradas na execucao
+folha_pagamento.xlsx
+documentos_acessorios/
+xml_relatorios/
+csv_planilhas/
+pagamentos_gerados/
+funcionarios_importar.csv
+LEIA-ME.txt
+Manual_XML/
+manual.css
+manual_de_uso.xhtml
+manual_de_uso_profissional.xml
+
+# Dados locais e sensiveis (NAO subir para o Git)
+dados_sistema.json
+certificados_clientes.json
+*.pfx
+*.p12
+*.pem
+*.key
+.env

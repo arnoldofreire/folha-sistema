@@ -1,0 +1,17 @@
+﻿teto = 8475.55
+
+[[faixas]]
+limite = 1621.00
+aliquota = 0.075
+
+[[faixas]]
+limite = 2902.84
+aliquota = 0.09
+
+[[faixas]]
+limite = 4354.27
+aliquota = 0.12
+
+[[faixas]]
+limite = 8475.55
+aliquota = 0.14

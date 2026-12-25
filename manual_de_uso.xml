@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manual_de_uso>
+  <identificacao>
+    <nome_sistema>Sistema de Folha de Pagamento, Contábil, Fiscal, Simples Nacional e Auditoria</nome_sistema>
+    <versao>2.5</versao>
+    <idioma>pt-BR</idioma>
+    <data_atualizacao>18/12/2026</data_atualizacao>
+    <publico_alvo>RH, Contabilidade, Departamento Fiscal e Gestores</publico_alvo>
+    <finalidade>Automatizar cálculos trabalhistas, contábeis, fiscais, Simples Nacional (Anexos I, III e V, Fator R e Simples Híbrido), auditoria cruzada e geração de documentos acessórios.</finalidade>
+  </identificacao>
+  <instalacao>
+    <requisito>Windows 10 ou 11 (64 bits)</requisito>
+    <requisito>Não é necessário ter Python instalado para usar o executável</requisito>
+    <requisito>Google Chrome, Edge ou Firefox para visualizar HTML/PDF</requisito>
+    <passo numero="1">Descompacte SistemaFolhaSimples_para_teste.zip</passo>
+    <passo numero="2">Mantenha SistemaFolhaSimples.exe e a pasta _internal juntos</passo>
+    <passo numero="3">Dê duplo clique em SistemaFolhaSimples.exe</passo>
+    <passo numero="4">Se o Windows exibir SmartScreen, clique em Mais informações e Executar assim mesmo</passo>
+  </instalacao>
+  <abas>
+    <aba numero="1" nome="Empresa e Simples">
+      <campo nome="Razao Social">Nome empresarial exibido nos relatórios.</campo>
+      <campo nome="CNPJ">CNPJ da empresa.</campo>
+      <campo nome="Competencia">AAAA-MM (ex.: 2026-12). Define o nome dos arquivos.</campo>
+      <campo nome="Atividade">comercio, industria ou servicos (define o Anexo do Simples).</campo>
+      <campo nome="RBT12">Receita Bruta dos últimos 12 meses.</campo>
+      <campo nome="Faturamento do Mes">Receita bruta do mês.</campo>
+      <campo nome="FS12">Folha de pagamento dos últimos 12 meses (obrigatória no PGDAS-D).</campo>
+      <campo nome="Simples Hibrido">Marcar apenas se recolher CBS e IBS por fora do DAS.</campo>
+    </aba>
+    <aba numero="2" nome="Funcionarios">
+      <campo nome="Nome">Nome completo.</campo>
+      <campo nome="CPF">Máscara automática 000.000.000-00.</campo>
+      <campo nome="Salario Base">Salário mensal contratual.</campo>
+      <campo nome="Dependentes">Dedução de R$ 189,59 por dependente no IRRF.</campo>
+      <campo nome="Horas Extras">Valor em reais a acrescentar no bruto.</campo>
+      <campo nome="Faltas">Valor em reais a descontar.</campo>
+    </aba>
+    <aba numero="3" nome="Notas Fiscais">
+      <campo nome="Numero">Número da nota fiscal.</campo>
+      <campo nome="Valor">Valor total da nota.</campo>
+      <campo nome="Tipo">Geral, Orgao Publico, Substituicao Tributaria ou Retencao na Fonte.</campo>
+    </aba>
+    <aba numero="4" nome="Ferias e Rescisao">
+      <campo nome="Salario Base">Salário de referência.</campo>
+      <campo nome="Meses Trabalhados">Fração >= 15 dias conta como mês inteiro.</campo>
+      <campo nome="Dias Trabalhados">Dias no mês da rescisão.</campo>
+      <campo nome="FGTS Depositado">Saldo para multa rescisória.</campo>
+      <campo nome="Aviso Previo">Dias de aviso indenizado.</campo>
+      <campo nome="Tipo de Desligamento">sem_justa_causa, pedido_demissao, acordo ou justa_causa.</campo>
+      <campo nome="Abono Pecuniario">Venda de 10 dias de férias.</campo>
+    </aba>
+  </abas>
+  <saidas>
+    <arquivo>folha_pagamento.xlsx (6 abas)</arquivo>
+    <pasta>documentos_acessorios/ (holerites, ferias, TRCT, guia DAS, INSS/FGTS, auditoria)</pasta>
+    <pasta>xml_relatorios/ (XML e HTML de conferência)</pasta>
+    <pasta>csv_planilhas/ (CSV com ; e UTF-8)</pasta>
+  </saidas>
+  <legislacao>
+    <inss teto="8475.55">7,5% até 1621,00; 9% até 2902,84; 12% até 4354,27; 14% até 8475,55</inss>
+    <irrf isencao="5000.00">Redução 978,62 - (0,133145 * bruto) até 7350,00; acima tabela progressiva</irrf>
+    <fgts aliquota="8%">Depósito pelo empregador</fgts>
+    <simples fator_r="28%">Anexos I, III e V; alíquota efetiva = (RBT12 * nominal - dedução) / RBT12</simples>
+    <simples_hibrido> CBS 10,5% + IBS 0,1% por fora do DAS</simples_hibrido>
+  </legislacao>
+</manual_de_uso>

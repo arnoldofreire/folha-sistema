@@ -1,0 +1,92 @@
+[anexo_i]
+[[anexo_i.faixas]]
+limite = 180000.00
+nominal = 0.04
+deducao = 0.00
+
+[[anexo_i.faixas]]
+limite = 360000.00
+nominal = 0.073
+deducao = 5940.00
+
+[[anexo_i.faixas]]
+limite = 720000.00
+nominal = 0.095
+deducao = 13860.00
+
+[[anexo_i.faixas]]
+limite = 1800000.00
+nominal = 0.107
+deducao = 22500.00
+
+[[anexo_i.faixas]]
+limite = 3600000.00
+nominal = 0.143
+deducao = 87300.00
+
+[[anexo_i.faixas]]
+limite = 4800000.00
+nominal = 0.19
+deducao = 378000.00
+
+[anexo_iii]
+[[anexo_iii.faixas]]
+limite = 180000.00
+nominal = 0.06
+deducao = 0.00
+
+[[anexo_iii.faixas]]
+limite = 360000.00
+nominal = 0.112
+deducao = 9360.00
+
+[[anexo_iii.faixas]]
+limite = 720000.00
+nominal = 0.135
+deducao = 17640.00
+
+[[anexo_iii.faixas]]
+limite = 1800000.00
+nominal = 0.16
+deducao = 35640.00
+
+[[anexo_iii.faixas]]
+limite = 3600000.00
+nominal = 0.21
+deducao = 125640.00
+
+[[anexo_iii.faixas]]
+limite = 4800000.00
+nominal = 0.33
+deducao = 648000.00
+
+[anexo_v]
+[[anexo_v.faixas]]
+limite = 180000.00
+nominal = 0.155
+deducao = 0.00
+
+[[anexo_v.faixas]]
+limite = 360000.00
+nominal = 0.18
+deducao = 4500.00
+
+[[anexo_v.faixas]]
+limite = 720000.00
+nominal = 0.195
+deducao = 9900.00
+
+[[anexo_v.faixas]]
+limite = 1800000.00
+nominal = 0.205
+deducao = 17100.00
+
+[[anexo_v.faixas]]
+limite = 3600000.00
+nominal = 0.23
+deducao = 62100.00
+
+[[anexo_v.faixas]]
+limite = 4800000.00
+nominal = 0.305
+deducao = 540000.00
