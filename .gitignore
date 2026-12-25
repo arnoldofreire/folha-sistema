@@ -30,3 +30,7 @@ certificados_clientes.json
 *.pem
 *.key
 .env
+# IDE e pacotes binarios
+.idea/
+*.iml
+*.zip
